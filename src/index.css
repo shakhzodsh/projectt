@@ -1,0 +1,15 @@
+@import "tailwindess";
+
+body{
+  overflow: hidden;
+  font-family: fantasy;
+}
+
+.activel{
+  background-color: #eef2ff ;
+  color: #432cd8 ;
+}
+
+.active > span{
+  background-color: #432cd8 ;
+}
